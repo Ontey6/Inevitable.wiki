@@ -176,8 +176,3 @@ ARE NOT RESPONSIBLE FOR ANY PROBLEMS, DAMAGES, OR LOSSES THAT MAY HAPPEN
 FROM USING THE SOFTWARE.
 
 </details>
-
----
-
-## 💬 Example
-Include a screenshot, command output, or config snippet here.
