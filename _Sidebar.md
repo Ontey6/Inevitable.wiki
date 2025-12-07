@@ -1,1 +1,2 @@
-[Home](https://github.com/Ontey6/Inevitable/wiki/)
+# Pages
+- [Home](https://github.com/Ontey6/Inevitable/wiki/)
