@@ -51,7 +51,7 @@ This will usually contain small bugs without hotfixes, but has the latest featur
 6. In the files on the left, open `Inevitable/build/libs/` and copy the `.jar` file in there _(CTRL + C)_
 7. Paste the `.jar` file in your server's `/plugins/` folder _(CTRL + V)_
 8. Restart or reload your server.
-9. Check `/plugins` to confirm successful load.
+9. Check the `/plugins` command to confirm successful load.
 </details>
 
 ---
