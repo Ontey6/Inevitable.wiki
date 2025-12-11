@@ -81,6 +81,6 @@ Usage: `/<cmd> [target]`
   - /smithing
   - /stonecutter
 
-# [API's](https://github.com/Ontey6/Inevitable/releases/tag/v1.0)
+# [APIs](https://github.com/Ontey6/Inevitable/releases/tag/v1.0)
 - [Color API](https://github.com/Ontey6/Inevitable/releases/download/v1.0/ColorAPI-v1.0.java)
 - [ActionSection API](https://github.com/Ontey6/Inevitable/releases/download/v1.0/ActionSectionAPI-v1.0.java)
