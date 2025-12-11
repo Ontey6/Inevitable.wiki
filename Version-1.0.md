@@ -42,7 +42,22 @@ on-quit:
 
 # Commands
 
-## Fly command
+## Configuration of Commands
+A command-configuration will look like this on v1.0:
+
+```yaml
+enderchest:
+    name: enderchest
+    description: Opens your enderchest
+    usage: /<command> [player]
+    enabled: true
+    permission: inevitable.command.enderchest
+    aliases:
+    - ec
+    options: {}
+```
+
+## Fly Command
 Toggles whether you can fly
 
 Command: `/fly`
