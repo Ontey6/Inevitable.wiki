@@ -1,4 +1,4 @@
-# 1.0 (Alpha version)
+# [1.0 (Alpha version)](Version-1.0)
 GUI & fly command, Join & Quit messages
 
 ## Added
